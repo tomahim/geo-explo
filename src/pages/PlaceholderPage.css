@@ -1,0 +1,83 @@
+.placeholder-page {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+}
+
+.back-link {
+  display: inline-block;
+  padding: 8px 20px;
+  margin: 24px 32px 0;
+  color: #aab;
+  text-decoration: none;
+  font-size: 0.92rem;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  transition: background 0.2s, color 0.2s;
+}
+
+.back-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.placeholder-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+}
+
+.placeholder-body h2 {
+  color: #fff;
+  font-size: 1.6rem;
+  margin: 0 0 8px;
+}
+
+.placeholder-desc {
+  color: #778;
+  font-size: 1rem;
+  max-width: 440px;
+  text-align: center;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.placeholder-map-box {
+  width: min(700px, 85vw);
+  height: 70vh;
+  max-height: 500px;
+  border-radius: 16px;
+  border: 2px dashed #334;
+  background: #12121e;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.placeholder-icon {
+  font-size: 3rem;
+}
+
+.placeholder-map-box p {
+  color: #556;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.placeholder-note {
+  font-size: 0.78rem !important;
+  color: #445;
+}
+
+.placeholder-note code {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 1px 6px;
+  border-radius: 3px;
+  font-size: 0.76rem;
+  color: #889;
+}
